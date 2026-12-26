@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Model weights (download links are in tracking_plan.md)
+*.onnx
+*.pth
+
+# Generated results
+/results/
+
+# Movies and the assignment document
+*.mp4
+*.mov
+*.avi
+*.mkv
+/Home Assignment*.pdf
+
+# Editor and operating system
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
