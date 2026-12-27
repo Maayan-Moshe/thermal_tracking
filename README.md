@@ -43,6 +43,9 @@ An ordinary person detector does not work here, because the person is only a bri
 
 Only the current and earlier frames are used, never later ones.
 
+See the [algorithmic flow](./algorithmic_flow.md) for the two processing
+passes, scoring rules, and a frame-by-frame example of losing a target.
+
 ### Tracking states
 
 | State | Meaning | Drawn |
